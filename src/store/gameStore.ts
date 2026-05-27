@@ -13,8 +13,6 @@ import {
   calculatePrestigePoints,
   calculateOfflineEarnings,
   canAfford,
-  isBusinessUnlocked,
-  isUpgradeUnlocked,
   getCriticalMultiplier,
   shouldCritical,
 } from '../utils/gameCalculations';
